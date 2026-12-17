@@ -117,7 +117,7 @@ All of these are plain edits in the code:
 
 ## Known limitations
 
-- Only the 16 x 20 board is supported, because the game over letters are laid out for it, even though the board size is a constructor parameter.
+- Board Size is customizable, though the GAME OVER text appears at the edges of the screen regardless.
 - The window is not resizable.
 - Custom pieces are not saved between sessions.
 - No wall kick for rotation and no hard drop.
